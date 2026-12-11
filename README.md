@@ -11,6 +11,7 @@ The guide index is organized as:
 /2026             destinations for 2026
 /2026/japan       Japan city guides
 /2026/tokyo       Tokyo itinerary
+/2026/taiwan      Taiwan itinerary (Tainan + Taipei)
 ```
 
 ## Tokyo 2026
@@ -21,7 +22,9 @@ The Tokyo guide is available at:
 /2026/tokyo
 ```
 
-It is built with Next.js 16, React 19, Tailwind CSS 4, and shadcn/ui.
+The Taiwan guide (December 11–17) is available at `/2026/taiwan`.
+
+Both guides are built with Next.js 16, React 19, Tailwind CSS 4, and shadcn/ui.
 
 ## Local setup
 
